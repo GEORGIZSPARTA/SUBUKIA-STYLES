@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Subukia Styles is a fashion storefront for shoes, dresses, and everyday style in Subukia, Kenya.">
+<title>Subukia Styles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+    --cream: #f6efe5;
+    --sand: #eadcc8;
+    --clay: #cf7b3d;
+    --forest: #1f4d3a;
+    --ink: #14211a;
+    --card: rgba(255, 252, 247, 0.88);
+    --white: #ffffff;
+    --shadow: 0 24px 60px rgba(20, 33, 26, 0.14);
+    --radius-lg: 28px;
+    --radius-md: 18px;
+    --max-width: 1140px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Manrope", sans-serif;
+    color: var(--ink);
+    background:
+        radial-gradient(circle at top left, rgba(207, 123, 61, 0.18), transparent 32%),
+        radial-gradient(circle at top right, rgba(31, 77, 58, 0.2), transparent 28%),
+        linear-gradient(180deg, #fbf6ef 0%, #f4ede1 100%);
+}
+
+a {
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.shell {
+    width: min(var(--max-width), calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.topbar {
+    padding: 20px 0 12px;
+}
+
+.topbar .shell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand-badge {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    color: var(--white);
+    background: linear-gradient(135deg, var(--clay), var(--forest));
+    box-shadow: var(--shadow);
+}
+
+.brand-text strong,
+.brand-text span {
+    display: block;
+}
+
+.brand-text strong {
+    font-size: 1rem;
+}
+
+.brand-text span {
+    font-size: 0.78rem;
+    opacity: 0.74;
+}
+
+.nav {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.nav .cta-mini {
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: var(--forest);
+    color: var(--white);
+}
+
+.hero {
+    padding: 18px 0 42px;
+}
+
+.hero-card {
+    background: linear-gradient(135deg, rgba(255, 250, 244, 0.84), rgba(234, 220, 200, 0.92));
+    border: 1px solid rgba(20, 33, 26, 0.06);
+    border-radius: calc(var(--radius-lg) + 4px);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 24px;
+    padding: 34px;
+}
+
+.eyebrow {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    background: rgba(255, 255, 255, 0.66);
+}
+
+.hero h1 {
+    margin: 18px 0 12px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2.7rem, 5vw, 5rem);
+    line-height: 0.95;
+}
+
+.hero p {
+    max-width: 58ch;
+    margin: 0;
+    font-size: 1.02rem;
+    line-height: 1.7;
+    opacity: 0.88;
+}
+
+.hero-actions,
+.hero-points {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+}
+
+.button-link,
+.button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 18px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 800;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.button-link {
+    background: var(--forest);
+    color: var(--white);
+    box-shadow: 0 14px 34px rgba(31, 77, 58, 0.22);
+}
+
+.button-secondary {
+    background: rgba(255, 255, 255, 0.7);
+    color: var(--ink);
+    border: 1px solid rgba(20, 33, 26, 0.08);
+}
+
+.button-link:hover,
+.button-link:focus-visible,
+.button-secondary:hover,
+.button-secondary:focus-visible {
+    transform: translateY(-2px);
+}
+
+.hero-points span {
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.65);
+    font-size: 0.92rem;
+}
+
+.hero-panel {
+    display: grid;
+    gap: 16px;
+}
+
+.panel-card {
+    padding: 22px;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(180deg, #fffdf9, #f2e6d6);
+    min-height: 180px;
+    position: relative;
+    overflow: hidden;
+}
+
+.panel-card::after {
+    content: "";
+    position: absolute;
+    inset: auto -40px -40px auto;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: rgba(31, 77, 58, 0.08);
+}
+
+.panel-card strong {
+    display: block;
+    font-size: 0.88rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.7;
+}
+
+.panel-card h2 {
+    margin: 10px 0 8px;
+    font-size: 1.6rem;
+}
+
+.panel-card p {
+    margin: 0;
+    max-width: 28ch;
+    line-height: 1.6;
+}
+
+.section {
+    padding: 26px 0 34px;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.section-head h2 {
+    margin: 0 0 8px;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    font-family: "Playfair Display", serif;
+}
+
+.section-head p {
+    margin: 0;
+    max-width: 52ch;
+    line-height: 1.7;
+    opacity: 0.82;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: var(--card);
+    border: 1px solid rgba(20, 33, 26, 0.08);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.product-art {
+    min-height: 220px;
+    padding: 22px;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    color: var(--white);
+}
+
+.product-art span {
+    font-size: 3.4rem;
+    line-height: 1;
+}
+
+.product-art strong {
+    max-width: 8ch;
+    font-size: 1.2rem;
+    line-height: 1.1;
+}
+
+.art-sneakers {
+    background: linear-gradient(135deg, #ff9956, #c55f20);
+}
+
+.art-heels {
+    background: linear-gradient(135deg, #2b6f52, #113a29);
+}
+
+.art-dress {
+    background: linear-gradient(135deg, #b05b6f, #672837);
+}
+
+.product-body {
+    padding: 22px;
+}
+
+.product-body h3 {
+    margin: 0 0 8px;
+    font-size: 1.24rem;
+}
+
+.product-body p {
+    margin: 0 0 14px;
+    line-height: 1.65;
+    opacity: 0.82;
+}
+
+.meta-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.price {
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: var(--forest);
+}
+
+.tag {
+    padding: 7px 10px;
+    border-radius: 999px;
+    background: rgba(31, 77, 58, 0.08);
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.story {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 22px;
+}
+
+.story-card,
+.contact-card {
+    background: var(--card);
+    border: 1px solid rgba(20, 33, 26, 0.08);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+}
+
+.story-card {
+    padding: 28px;
+}
+
+.story-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 22px;
+}
+
+.stat {
+    padding: 16px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.stat strong {
+    display: block;
+    font-size: 1.4rem;
+}
+
+.contact-card {
+    padding: 28px;
+    background: linear-gradient(160deg, rgba(31, 77, 58, 0.96), rgba(20, 33, 26, 0.96));
+    color: var(--white);
+}
+
+.contact-card h3 {
+    margin-top: 0;
+    font-size: 1.7rem;
+}
+
+.contact-list {
+    display: grid;
+    gap: 12px;
+    margin: 18px 0 24px;
+}
+
+.contact-item {
+    padding: 14px 16px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.contact-item strong,
+.contact-item span {
+    display: block;
+}
+
+.contact-item span {
+    margin-top: 4px;
+    opacity: 0.85;
+}
+
+.footer {
+    padding: 24px 0 38px;
+    text-align: center;
+    font-size: 0.94rem;
+    opacity: 0.74;
+}
+
+@media (max-width: 920px) {
+    .hero-grid,
+    .products,
+    .story {
+        grid-template-columns: 1fr;
+    }
+
+    .section-head {
+        align-items: start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 640px) {
+    .topbar .shell {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-grid {
+        padding: 24px;
+    }
+
+    .story-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 2.7rem;
+    }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+    <div class="shell">
+        <a class="brand" href="#home">
+            <div class="brand-badge">SS</div>
+            <div class="brand-text">
+                <strong>Subukia Styles</strong>
+                <span>Fashion for everyone</span>
+            </div>
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a class="cta-mini" href="https://wa.me/254720632493?text=Hello%20Subukia%20Styles%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer">Order Now</a>
+        </nav>
+    </div>
+</header>
+
+<main id="home">
+    <section class="hero">
+        <div class="shell">
+            <div class="hero-card">
+                <div class="hero-grid">
+                    <div>
+                        <div class="eyebrow">Styled in Subukia, Kenya</div>
+                        <h1>Fresh looks. Easy ordering. Everyday confidence.</h1>
+                        <p>Subukia Styles brings together standout shoes, elegant heels, and everyday fashion pieces for customers who want style that feels good and shops fast on WhatsApp.</p>
+                        <div class="hero-actions">
+                            <a class="button-link" href="https://wa.me/254720632493?text=Hello%20Subukia%20Styles%2C%20I%20want%20to%20shop." target="_blank" rel="noopener noreferrer">Shop on WhatsApp</a>
+                            <a class="button-secondary" href="#products">View products</a>
+                        </div>
+                        <div class="hero-points" aria-label="Store highlights">
+                            <span>Fast WhatsApp orders</span>
+                            <span>Affordable prices</span>
+                            <span>Local customer support</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-panel">
+                        <div class="panel-card">
+                            <strong>New arrival</strong>
+                            <h2>Weekend Step Set</h2>
+                            <p>Comfort-first sneakers designed for daily movement and clean casual outfits.</p>
+                        </div>
+                        <div class="panel-card">
+                            <strong>Style promise</strong>
+                            <h2>Simple fashion that still feels special.</h2>
+                            <p>Curated pieces, straightforward ordering, and a brand look that is ready to publish online.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="products">
+        <div class="shell">
+            <div class="section-head">
+                <div>
+                    <h2>Popular products</h2>
+                    <p>These starter cards are already set up for GitHub Pages. You can change the names, prices, colors, and WhatsApp messages directly in the HTML whenever your stock changes.</p>
+                </div>
+            </div>
+
+            <div class="products">
+                <article class="product">
+                    <div class="product-art art-sneakers" aria-hidden="true">
+                        <strong>Street-ready sneakers</strong>
+                        <span>S</span>
+                    </div>
+                    <div class="product-body">
+                        <h3>Sneakers</h3>
+                        <p>Lightweight everyday shoes that match jeans, skirts, and relaxed weekend wear.</p>
+                        <div class="meta-row">
+                            <span class="price">KSh 2,500</span>
+                            <span class="tag">Best seller</span>
+                        </div>
+                        <a class="button-link" href="https://wa.me/254720632493?text=Hello%20Subukia%20Styles%2C%20I%20want%20to%20order%20Sneakers." target="_blank" rel="noopener noreferrer">Order sneakers</a>
+                    </div>
+                </article>
+
+                <article class="product">
+                    <div class="product-art art-heels" aria-hidden="true">
+                        <strong>Elegant event heels</strong>
+                        <span>H</span>
+                    </div>
+                    <div class="product-body">
+                        <h3>High Heels</h3>
+                        <p>Designed for special occasions, dressy looks, and a more polished finish.</p>
+                        <div class="meta-row">
+                            <span class="price">KSh 3,000</span>
+                            <span class="tag">Event wear</span>
+                        </div>
+                        <a class="button-link" href="https://wa.me/254720632493?text=Hello%20Subukia%20Styles%2C%20I%20want%20to%20order%20High%20Heels." target="_blank" rel="noopener noreferrer">Order heels</a>
+                    </div>
+                </article>
+
+                <article class="product">
+                    <div class="product-art art-dress" aria-hidden="true">
+                        <strong>Easy statement dress</strong>
+                        <span>D</span>
+                    </div>
+                    <div class="product-body">
+                        <h3>Dress</h3>
+                        <p>A versatile piece for casual days, celebrations, and smart everyday dressing.</p>
+                        <div class="meta-row">
+                            <span class="price">KSh 1,800</span>
+                            <span class="tag">Everyday style</span>
+                        </div>
+                        <a class="button-link" href="https://wa.me/254720632493?text=Hello%20Subukia%20Styles%2C%20I%20want%20to%20order%20the%20Dress." target="_blank" rel="noopener noreferrer">Order dress</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="shell">
+            <div class="story">
+                <div class="story-card">
+                    <div class="section-head">
+                        <div>
+                            <h2>Why shoppers choose us</h2>
+                            <p>Subukia Styles is built for direct selling: clean product highlights, simple contact options, and a professional first impression for customers visiting from social media.</p>
+                        </div>
+                    </div>
+                    <div class="story-stats">
+                        <div class="stat">
+                            <strong>3</strong>
+                            <span>Starter product cards</span>
+                        </div>
+                        <div class="stat">
+                            <strong>1</strong>
+                            <span>Simple page to upload</span>
+                        </div>
+                        <div class="stat">
+                            <strong>24/7</strong>
+                            <span>Online brand presence</span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="contact-card" id="contact">
+                    <h3>Ready to publish and start selling</h3>
+                    <p>Use the details below as placeholders for now, then swap in your real number, Instagram, or location before publishing.</p>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <strong>WhatsApp</strong>
+                            <span>0720632493</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Location</strong>
+                            <span>Subukia, Kenya</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Best for</strong>
+                            <span>Instagram bio links, Facebook promotion, and direct WhatsApp orders</span>
+                        </div>
+                    </div>
+                    <a class="button-link" href="https://wa.me/254720632493?text=Hello%20Subukia%20Styles%2C%20I%20want%20more%20information." target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+                </aside>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="shell">
+        <p>Subukia Styles | Built for GitHub Pages and easy WhatsApp ordering.</p>
+    </div>
+</footer>
+</body>
+</html>
